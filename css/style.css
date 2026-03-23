@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root{
+	--color-menu:#fff;
+	--color-menu-hover:#4f6793;
+	--color-body:#000;
+	--color-primary:#9a1317;
+	--color-titulo:#000; 
+	--fondo-footer: #121212;
+	--btn-footer:#222f57;
+}
+
+body{
+	font-family: "Bricolage Grotesque", sans-serif;
+	font-size: 16px;
+	color: var(--color-body); 
+	line-height: 1.7;
+}
+
+header{
+	font-family: "Poppins", sans-serif;
+	background-color: #000;
+}
+
+#hero{
+	background-image: url("../img/IMG_0039_VSCO.jpeg");
+	background-size: cover;
+	background-position: center;
+	background-color: rgba(0,0,0,0.40);
+	background-blend-mode: multiply;
+	padding: 10% 0;
+	text-align: center;
+}
+
+#hero h1{
+	font-size: 90px;
+}
+
+#acerca{
+	background-image: url("../img/estrellas.png");
+	background-size: contain;
+	background-repeat: no-repeat;
+    background-position: center;
+	padding: 80px;
+	text-align: center;
+}
+
+#servicios{
+	background-color: var(--color-menu-hover);
+	font-family: "Poppins", sans-serif;
+	color: #fff;
+	padding: 80px;
+	text-align: center;
+}
+
+#servicios p{
+	font-size: 14px;
+}
+
+.icono-circulo{
+	width: 100px;
+	height: 100px;
+	line-height: 100px;
+	border-radius: 100%;
+	margin: 40px;
+	font-size: 40px;
+	box-shadow: 0px 0px 9px 0px #ddd;
+}
+
+
+#contacto{
+	background-color: var(--color-menu-hover);
+	color: #fff;
+}
+
+.formulario-contacto{
+    margin-top: 30px;
+}
+
+.formulario-contacto form{
+    display:flex;
+    flex-direction:column;
+	max-width: 500px;  
+    margin: 0 auto;
+}
+.formulario-contacto label{
+    margin-top:15px;
+    margin-bottom:5px;
+}
+.formulario-contacto input, 
+.formulario-contacto textarea{
+    padding:12px;
+    border:none;
+    border-radius:5px;
+    background:#fff;
+    color:#333;
+}
+.formulario-contacto input:focus, 
+.formulario-contacto textarea:focus{
+    outline:none;
+    border:1px solid #4f6793;
+}
+.formulario-contacto button{
+    margin-top:20px;
+    padding:12px;
+    border:none;
+    background: var(--btn-footer);
+    color:white;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+.formulario-contacto button:hover{
+    background: #fff;
+	color: #222f57;
+}
+
+#proyectos h2{
+	margin: 50px;
+	text-align: center;
+}
+
+#proyectos p{
+	text-align: center;
+}
+
+.img-galeria {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  object-position: center top;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.img-galeria:hover {
+  transform: scale(1.05);
+}
+
+figure {
+  margin: 0 0 15px 0;
+  overflow: hidden;
+  margin: 0 0 15px 0;
+}
+
+figcaption {
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+
+footer{
+	background-color: var(--color-menu-hover);
+	padding: 20px;
+	color: #fff;
+	text-align: center;
+}
